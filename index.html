@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>반도체 모닝 브리핑</title>
+  <meta name="description" content="출근길 6~7분으로 듣는 반도체 최신 동향, 8대공정, 현업 엔지니어링과 실전 면접 인사이트">
+  <style>
+    :root { color-scheme: light dark; --fg:#111; --muted:#666; --bg:#fafafa; --card:#fff; --line:#e5e5e5; --accent:#2563eb; }
+    @media (prefers-color-scheme: dark) { :root { --fg:#f2f2f2; --muted:#aaa; --bg:#111; --card:#1a1a1a; --line:#2c2c2c; --accent:#60a5fa; } }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--fg); font-family:-apple-system,BlinkMacSystemFont,"Pretendard","Apple SD Gothic Neo","Noto Sans KR",sans-serif; line-height:1.6; }
+    main { max-width: 640px; margin: 0 auto; padding: 40px 20px 64px; }
+    header { display:flex; gap:16px; align-items:center; margin-bottom: 28px; }
+    .art { width:84px; height:84px; border-radius:18px; background:linear-gradient(135deg,#1e3a8a,#2563eb 55%,#38bdf8); display:flex; align-items:center; justify-content:center; color:#fff; font-size:30px; flex:0 0 auto; }
+    h1 { font-size: 1.6rem; margin: 0 0 4px; letter-spacing:-.02em; }
+    .sub { margin:0; color:var(--muted); font-size:.95rem; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px; margin: 16px 0; }
+    h2 { font-size:1.05rem; margin:0 0 8px; }
+    p { margin: 0 0 10px; }
+    .url { display:flex; gap:8px; margin-top:10px; }
+    input[type=text] { flex:1 1 auto; min-width:0; font-size:.9rem; padding:10px 12px; border:1px solid var(--line); border-radius:10px; background:var(--bg); color:var(--fg); }
+    button, .btn { font-size:.9rem; padding:10px 14px; border-radius:10px; border:1px solid var(--accent); background:var(--accent); color:#fff; text-decoration:none; cursor:pointer; white-space:nowrap; }
+    .btn.ghost { background:transparent; color:var(--accent); }
+    ol { margin:0; padding-left: 1.25em; }
+    li { margin-bottom: 6px; }
+    .muted { color:var(--muted); font-size:.9rem; }
+    ul.eps { list-style:none; padding:0; margin:0; }
+    ul.eps li { padding:10px 0; border-top:1px solid var(--line); }
+    ul.eps li:first-child { border-top:0; }
+    footer { margin-top:28px; text-align:center; color:var(--muted); font-size:.85rem; }
+    #copied { color:#16a34a; font-size:.85rem; display:none; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="art" aria-hidden="true">🎙️</div>
+    <div>
+      <h1>반도체 모닝 브리핑</h1>
+      <p class="sub">출근길 6~7분으로 듣는 반도체 최신 동향, 8대공정, 현업 엔지니어링과 실전 면접 인사이트</p>
+    </div>
+  </header>
+
+  <section class="card">
+    <h2>Apple 팟캐스트에서 듣기</h2>
+    <ol>
+      <li>iPhone <strong>Apple 팟캐스트</strong> 앱을 엽니다.</li>
+      <li><strong>프로그램 보관함 → 추가 → URL로 프로그램 팔로우</strong>를 누릅니다.</li>
+      <li>아래 RSS 주소를 붙여넣고 <strong>팔로우</strong>합니다.</li>
+    </ol>
+    <div class="url">
+      <input type="text" id="rss" value="https://oh183.github.io/semi-morning-brief/feed.xml" readonly aria-label="RSS 주소">
+      <button type="button" id="copy">복사</button>
+    </div>
+    <p id="copied" style="margin-top:8px;">복사했어요. Apple 팟캐스트에 붙여넣어 주세요.</p>
+    <p class="muted" style="margin-top:10px;">Pocket Casts, Overcast 등 다른 팟캐스트 앱에서도 "URL로 추가"에 같은 주소를 넣으면 구독됩니다.</p>
+  </section>
+
+  <section class="card">
+    <h2>구독 링크</h2>
+    <p>
+      <a class="btn" id="feedlink" href="feed.xml">RSS 피드 열기</a>
+      <a class="btn ghost" href="https://podcasts.apple.com/" target="_blank" rel="noopener">Apple 팟캐스트 열기</a>
+    </p>
+    <p class="muted">새 에피소드는 매일 아침 자동으로 올라오고, 구독한 앱에 자동으로 받아집니다.</p>
+  </section>
+
+  <section class="card">
+    <h2>에피소드</h2>
+    <ul class="eps" id="eps">
+      <li class="muted">첫 에피소드는 곧 올라옵니다. RSS 피드에 에피소드가 추가되면 여기에서도 볼 수 있어요.</li>
+    </ul>
+  </section>
+
+  <footer>
+    반도체 모닝 브리핑 · <a href="feed.xml">feed.xml</a>
+  </footer>
+</main>
+<script>
+  (function () {
+    var btn = document.getElementById('copy');
+    var input = document.getElementById('rss');
+    var copied = document.getElementById('copied');
+    btn.addEventListener('click', function () {
+      var done = function () { copied.style.display = 'block'; setTimeout(function () { copied.style.display = 'none'; }, 2500); };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(input.value).then(done, function () { input.select(); document.execCommand('copy'); done(); });
+      } else { input.select(); document.execCommand('copy'); done(); }
+    });
+    fetch('feed.xml').then(function (r) { return r.text(); }).then(function (t) {
+      var doc = new DOMParser().parseFromString(t, 'application/xml');
+      var items = doc.querySelectorAll('item');
+      if (!items.length) return;
+      var ul = document.getElementById('eps');
+      ul.innerHTML = '';
+      Array.prototype.forEach.call(items, function (it) {
+        var title = (it.querySelector('title') || {}).textContent || '에피소드';
+        var date = (it.querySelector('pubDate') || {}).textContent || '';
+        var dur = (it.querySelector('itunes\\:duration') || {}).textContent || '';
+        var enc = it.querySelector('enclosure');
+        var li = document.createElement('li');
+        var a = document.createElement('a');
+        a.href = enc ? enc.getAttribute('url') : '#';
+        a.textContent = title;
+        li.appendChild(a);
+        var meta = document.createElement('div');
+        meta.className = 'muted';
+        meta.textContent = [date, dur].filter(Boolean).join(' · ');
+        li.appendChild(meta);
+        ul.appendChild(li);
+      });
+    }).catch(function () {});
+  })();
+</script>
+</body>
+</html>

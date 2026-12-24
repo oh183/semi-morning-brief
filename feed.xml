@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>반도체 모닝 브리핑</title>
+    <link>https://oh183.github.io/semi-morning-brief/</link>
+    <atom:link href="https://oh183.github.io/semi-morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>출근길 6~7분으로 듣는 반도체 최신 동향, 8대공정, 현업 엔지니어링과 실전 면접 인사이트</description>
+    <language>ko</language>
+    <copyright>반도체 모닝 브리핑</copyright>
+    <lastBuildDate>Thu, 24 Dec 2026 02:45:00 GMT</lastBuildDate>
+    <generator>semi-morning-brief</generator>
+    <itunes:author>반도체 모닝 브리핑</itunes:author>
+    <itunes:summary>출근길 6~7분으로 듣는 반도체 최신 동향, 8대공정, 현업 엔지니어링과 실전 면접 인사이트</itunes:summary>
+    <itunes:subtitle>출근길 6~7분 반도체 최신 동향·8대공정·실전 면접 인사이트</itunes:subtitle>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:owner>
+      <itunes:name>반도체 모닝 브리핑</itunes:name>
+    </itunes:owner>
+    <itunes:category text="Technology"/>
+  </channel>
+</rss>
