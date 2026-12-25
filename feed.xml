@@ -10,7 +10,7 @@
     <description>출근길 6~7분으로 듣는 반도체 최신 동향, 8대공정, 현업 엔지니어링과 실전 면접 인사이트</description>
     <language>ko</language>
     <copyright>반도체 모닝 브리핑</copyright>
-    <lastBuildDate>Fri, 25 Dec 2026 07:30:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 07:30:00 +0900</lastBuildDate>
     <generator>semi-morning-brief</generator>
     <image>
       <url>https://oh183.github.io/semi-morning-brief/artwork.jpg</url>
@@ -27,6 +27,26 @@
       <itunes:name>반도체 모닝 브리핑</itunes:name>
     </itunes:owner>
     <itunes:category text="Technology"/>
+    <item>
+      <title>Ep.04 · 포토(노광) 공정과 ASML 부품 10% 인상 — CD·Overlay·Focus·Dose와 웨이퍼 맵 패턴 분석</title>
+      <guid isPermaLink="false">semi-morning-brief-ep04</guid>
+      <pubDate>Sat, 26 Dec 2026 07:30:00 +0900</pubDate>
+      <description><![CDATA[ASML의 2027년 EUV·DUV 교체용 부품 10% 일괄 인상·희토류 변수와 8대공정 ③ 포토(Photo / 노광) 실전 총정리!
+- 해상도 공식 R=k₁·λ/NA, 초점 여유 DOF=k₂·λ/NA², ArF 액침(193nm) → EUV(13.5nm) → High-NA EUV(0.55)
+- 300mm 웨이퍼 맵(Shot·Die·Exposure Area), CD vs Overlay, Focus vs Dose, Uniformity, Rework·스크러버 관리
+- 실전 면접 질문: 특정 영역(Edge/Center/특정 Shot) 불량 집중 시 원인 4단계 추론 & FEM 검증
+
+출처:
+- 뉴스핌(2026-12-25) ASML 2027년 부품 가격 10% 인상·EUV 증설: https://news.nate.com/view/20261225n02549
+- 뉴스핌(2026-12-25) High-NA EUV·비대칭 광학계 분석: https://newspim.com/news/view/20261224000601
+- 허프포스트코리아(2026-12-24) SK하이닉스 EUV 계약·중국 희토류 변수: https://www.huffingtonpost.kr/article/263245
+- 참고 기술 정리: 김첨지 포토 공정 개념편 (https://kimcheomji.tistory.com/13), PHOTO Book (https://study.semitoon.com/photo/chapters/window)]]></description>
+      <enclosure url="https://oh183.github.io/semi-morning-brief/episodes/ep04.mp3" length="2841452" type="audio/mpeg"/>
+      <itunes:duration>00:05:55</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Ep.03 · 산화 공정과 부품 납기 대란 — 건식·습식 산화, Trend 관리, 산포 3단계 분해</title>
       <guid isPermaLink="false">semi-morning-brief-ep03</guid>
