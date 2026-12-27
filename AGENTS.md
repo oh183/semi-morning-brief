@@ -23,9 +23,9 @@ Please structure each episode brief concisely in Korean:
 ```markdown
 # Ep.{NN} Research Brief — {공정/주제} ({YYYY-MM-DD})
 
-## 1. 1차 공식 출처 (Primary Sources)
+## 1. 1차 공식 출처 & 학술 논문 (Primary Sources & Papers)
 - [출처명](URL) — 핵심 팩트/수치 1~2줄 요약
-- ...
+- **학술/학회 논문 (주제별 1건+ 권장)**: IEDM, VLSI Symposium, ISSCC, IEEE(EDL/TED), imec, arXiv 등 해당 공정 병목을 다루는 논문·연구 발표 — **"학계가 푸는 병목 → 2~5년 뒤 양산 로드맵 → 실제 팹 양산까지 남은 허들(수율·산포·비용·신뢰성)"** 3단으로 요약 (시험 구조 수치를 양산 결과로 과대해석 금지)
 
 ## 2. 최신 업계 뉴스 & 전략 심층 분석 (선택 · 최근 1~3일)
 - [매체명/공식](URL) — 핵심 사실 및 SK하이닉스/산업 연결 포인트
