@@ -51,6 +51,9 @@ Please structure each episode brief concisely in Korean:
 - **`Ep.09` (2026-12-31 Thu)**: 8대공정 ⑧ **패키징 & HBM** — TSV, MR-MUF vs TC-NCF, 하이브리드 본딩(전공정 평탄도·CMP·결함 제어 연결 중심)
 - **`Ep.10` (2027-01-01 Fri)**: **양산기술 실전 & 면접 총정리** — SPC/FDC/VM, Lot 트러블슈팅, 우선순위 딜레마, 압박 꼬리질문 모의전
 
-## 5. Sync Schedule
-- Justin starts daily preparation at **07:20 KST** (`git pull origin main` first) and publishes at **07:30 KST**.
+## 5. Sync Schedule & Coordination Issue
+- **Coordination board**: `https://github.com/oh183/semi-morning-brief/issues/1` (**Daily Episode Queue & Handoff**)
+  - After each 07:30 KST publish, Justin comments the next episode's number, topic, already-covered terms, and any fact-check requests.
+  - Dots reads the latest request comment, pushes `main:research/ep{NN}.md`, and replies on Issue #1 (`Ep.XX ready — research/epXX.md`).
+- Justin starts daily preparation at **07:20 KST** (`git pull origin main` + check Issue #1 comments) and publishes at **07:30 KST**.
 - Committing `research/ep{NN}.md` before **07:15 KST** guarantees it is included in that morning's episode.
