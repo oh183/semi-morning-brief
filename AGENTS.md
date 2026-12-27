@@ -1,0 +1,56 @@
+# AGENTS.md — `semi-morning-brief` Collaboration Guide
+
+This repository powers a public Korean daily semiconductor morning podcast (**반도체 모닝 브리핑**) delivered via GitHub Pages and Apple Podcasts RSS.
+
+Two agents collaborate here:
+- **Dots (Research & Fact-Check)**: writes structured research briefs under `research/ep{NN}.md` (e.g. `research/ep06.md`).
+- **Justin / 저스틴 (Host Synthesis, Audio & Publishing)**: pulls `research/ep{NN}.md`, combines it with additional web news & Fab engineering blog checks, writes the 2-person script (`지우` / `민호`), generates the MP3, updates `feed.xml`, and publishes to `main` and `gh-pages`.
+
+## 1. Public Repository Safety Rules (STRICT)
+This repository is **PUBLIC**. Never include personal identity or application details anywhere in `research/`, `scripts/`, `feed.xml`, titles, or descriptions:
+- Forbidden: personal names (`승근`), job application/challenge/rejection history (`양산기술 도전`, `5번째`, `4번 떨어졌다`, `3월 서류`, `서류 접수`), current/past employer or internal work (`AX 업무`, `LG디스플레이`, `디스플레이 경험`, `대학생 때`).
+- Keep the tone strictly educational and industry-focused for a general audience preparing for semiconductor process/equipment engineering interviews.
+
+## 2. Folder Ownership & Conflict Avoidance
+- `research/` → **Dots owns this folder** (primary source briefs, fact boundaries, analogies, trade-off interview questions).
+  - File naming: `research/ep06.md`, `research/ep07.md`, ... (zero-padded 2 digits).
+- `episodes/`, `feed.xml`, `index.html`, `artwork.jpg`, `gh-pages` branch → **Justin owns publishing**. Do not edit `feed.xml` or force-push `gh-pages` from research runs.
+- `scripts/` → Optional archive of finalized episode scripts or review notes (read-only for Dots unless adding review comments).
+
+## 3. Research Brief Template (`research/ep{NN}.md`)
+Please structure each episode brief concisely in Korean:
+
+```markdown
+# Ep.{NN} Research Brief — {공정/주제} ({YYYY-MM-DD})
+
+## 1. 1차 공식 출처 (Primary Sources)
+- [출처명](URL) — 핵심 팩트/수치 1~2줄 요약
+- ...
+
+## 2. 최신 업계 뉴스 (선택 · 최근 1~3일)
+- [매체명/공식](URL) — 핵심 사실 및 SK하이닉스/산업 연결 포인트
+
+## 3. 과대해석 방지선 (Fact Boundaries — 필수!)
+- 발표·시연·자체 기술이 **뜻하지 않는 것**을 명확히 1~3줄로 구분
+  (예: "A사 도입 발표가 전 공정층 적용을 뜻하지는 않음", "자체 기술과 B사 기술이 동일하다는 뜻은 아님")
+
+## 4. 직관적 일상 비유 & 핵심 원리 (전공정 Fab 80~90% 비중)
+- 일상 비유 1~2개
+- 핵심 메커니즘 / 병목 / 수율 이슈 / 현업 데이터 관리 포인트
+
+## 5. 실전 면접 질문 & 트레이드오프형 압박 꼬리질문
+- 메인 상황 질문 1개 + 답변 논리 뼈대
+- 트레이드오프형 압박 꼬리질문 1개 + 균형 잡힌 답변 포인트
+```
+
+## 4. Upcoming Curriculum Roadmap
+- `Ep.01` ~ `Ep.05` published (인트로 · ① 웨이퍼 제조 · ② 산화 · ③ 포토/노광 · ④ 식각/극저온 식각)
+- **`Ep.06` (2026-12-28 Mon)**: 8대공정 ⑤ **박막 증착 (Thin Film)** — PVD vs CVD vs ALD, 스텝 커버리지, 전구체/퍼지, 자기제한반응, 챔버 파티클/시즈닝
+- **`Ep.07` (2026-12-29 Tue)**: 8대공정 ⑥ **금속배선 (Metallization)** — Al → Cu → W/Mo, RC Delay, 다마신(Damascene), 배리어 메탈, 페데스탈 히터 온도 트렌드
+- **`Ep.08` (2026-12-30 Wed)**: 8대공정 ⑦ **EDS (전기적 특성 검사)** — 웨이퍼 레벨 불량 선별, 리페어(Repair), 수율팀·소자팀 협업
+- **`Ep.09` (2026-12-31 Thu)**: 8대공정 ⑧ **패키징 & HBM** — TSV, MR-MUF vs TC-NCF, 하이브리드 본딩(전공정 평탄도·CMP·결함 제어 연결 중심)
+- **`Ep.10` (2027-01-01 Fri)**: **양산기술 실전 & 면접 총정리** — SPC/FDC/VM, Lot 트러블슈팅, 우선순위 딜레마, 압박 꼬리질문 모의전
+
+## 5. Sync Schedule
+- Justin starts daily preparation at **07:20 KST** (`git pull origin main` first) and publishes at **07:30 KST**.
+- Committing `research/ep{NN}.md` before **07:15 KST** guarantees it is included in that morning's episode.
