@@ -10,7 +10,7 @@
     <description>출근길 6~7분으로 듣는 반도체 최신 동향, 8대공정, 현업 엔지니어링과 실전 면접 인사이트</description>
     <language>ko</language>
     <copyright>반도체 모닝 브리핑</copyright>
-    <lastBuildDate>Sun, 27 Dec 2026 07:30:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:30:00 +0900</lastBuildDate>
     <generator>semi-morning-brief</generator>
     <image>
       <url>https://oh183.github.io/semi-morning-brief/artwork.jpg</url>
@@ -27,6 +27,33 @@
       <itunes:name>반도체 모닝 브리핑</itunes:name>
     </itunes:owner>
     <itunes:category text="Technology"/>
+    <item>
+      <title>Ep.06 · HBM4E 8단 조기 양산 심층 해부 &amp; 박막 증착(PVD·CVD·ALD) · IEDM 2026 논문</title>
+      <guid isPermaLink="false">semi-morning-brief-ep06</guid>
+      <pubDate>Mon, 28 Dec 2026 07:30:00 +0900</pubDate>
+      <description><![CDATA[빅뉴스 심층 분석과 8대공정 ⑤ 박막 증착(Thin Film) + 학회 논문 레이어 총정리!
+- SK하이닉스 HBM4E 8단 32GB 조기 양산(2026-12-27): 왜 12단이 아닌 8단인가(동일 1c DRAM 다이 기준 1.5배 큐브 공급·AI 추론/비용·검증된 12nm 베이스 다이), 초기 인증용 상용 샘플 성격 구분
+- 경쟁사 3단계 교차 검증(2026-12-28 기준): 삼성전자(2026-05-29 12단 샘플, 10-29 IR '27년 상반기 양산', 12월 언론 3월 추진 보도·공식 확정 전) vs 마이크론(2026-06-24 IR 1γ 기반 '27년 양산 예정', TSMC 로직 다이, 12월 콜 '27년 완판'·구체적 HBM4E 양산일 미확정)
+- 박막 증착(PVD 스퍼터링 vs CVD 4단계·율속 구간 vs ALD 자기제한반응·스텝 커버리지), 챔버 파티클·시즈닝 심화
+- 학술 논문(imec IEDM 2026-12-18): 3D NAND z-pitch 스케일링 병목 → 영역 선택적 증착(ASD) + 공기층 → 5-워드라인 시험 구조 수치와 상용 양산 사이 남은 허들
+- 실전 면접 질문: PM 직후 CVD 챔버 파티클 급증 시 4단계 대응 &amp; 트레이드오프 꼬리질문("납기 급한데 시즈닝 웨이퍼 절반으로 줄일까?")
+
+출처:
+- SK하이닉스 뉴스룸 HBM4E 양산 발표(2026-12-27): https://news.skhynix.com/en/mass-production-hbm4e/
+- 삼성전자 뉴스룸 HBM4E 12단 샘플(2026-05-29): https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%EC%84%B8%EA%B3%84-%EC%B5%9C%EC%B4%88-hbm4e-12%EB%8B%A8-%EC%83%98%ED%94%8C-%EC%B6%9C%ED%95%98
+- 삼성전자 3Q IR(2026-10-29, 뉴스1/파이낸셜뉴스): https://www.fnnews.com/news/202610291047385183
+- Micron FQ3 2026 IR(2026-06-24): https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-Third-Quarter-of-Fiscal-2026/default.aspx
+- TrendForce(2026-05-22/08-12): https://www.trendforce.com/news/2026/08/12/news-micron-flags-hbm4e-as-start-of-custom-hbm-era-hbm-market-could-tilt-toward-dual-or-single-suppliers/
+- Yahoo Finance(2026-12-27): https://finance.yahoo.com/technology/articles/sk-hynix-begun-mass-production-193702112.html
+- SK하이닉스 뉴스룸 Thinfilm기술담당: https://news.skhynix.co.kr/thinfilm-technical-manager/
+- imec IEDM 2026(2026-12-18): https://www.imec-int.com/en/articles/unlocking-z-pitch-scaling-next-generation-3d-nand-flash-0
+- 참고 기술 정리: 김첨지 증착 개념편(https://kimcheomji.tistory.com/17) / 실전편(https://kimcheomji.tistory.com/18)]]></description>
+      <enclosure url="https://oh183.github.io/semi-morning-brief/episodes/ep06.mp3" length="5159468" type="audio/mpeg"/>
+      <itunes:duration>00:10:45</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Ep.05 · 식각(Etch) 공정과 극저온 식각 — HARC, Bowing·Twisting·Notching, EPD·포커스 링·인터락</title>
       <guid isPermaLink="false">semi-morning-brief-ep05</guid>
