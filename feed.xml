@@ -10,7 +10,7 @@
     <description>출근길 6~7분으로 듣는 반도체 최신 동향, 8대공정, 현업 엔지니어링과 실전 면접 인사이트</description>
     <language>ko</language>
     <copyright>반도체 모닝 브리핑</copyright>
-    <lastBuildDate>Mon, 28 Dec 2026 07:30:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 07:30:00 +0900</lastBuildDate>
     <generator>semi-morning-brief</generator>
     <image>
       <url>https://oh183.github.io/semi-morning-brief/artwork.jpg</url>
@@ -27,6 +27,33 @@
       <itunes:name>반도체 모닝 브리핑</itunes:name>
     </itunes:owner>
     <itunes:category text="Technology"/>
+    <item>
+      <title>Ep.07 · 금속배선(Al→Cu 다마신→Mo/Ru) · HBM4E 점유율·장기계약 수주산업화 · IITC 논문</title>
+      <guid isPermaLink="false">semi-morning-brief-ep07</guid>
+      <pubDate>Tue, 29 Dec 2026 07:30:00 +0900</pubDate>
+      <description><![CDATA[HBM4E 시장·비즈니스 프레임 보강 + 8대공정 ⑥ 금속배선(Metallization) + imec IITC 2025 Ru 논문 총정리!
+- 시장·비즈니스 프레임(2026-12-29 기준): Counterpoint Q3 매출 점유율 SK 44% vs 삼성 35%(1년 새 33%p→9%p), 2027년 출하량/매출 역전 전망, Omdia 엔비디아 비중 71%→57%→43% 전망, 마이크론 SEC 공시 중장기 계약잔액 173조 원(+38조)·계약부채 36조 원(2배) → '선계약·후투자' 수주산업화
+- 금속배선(BEOL ≠ 후공정 패키징): RC Delay, Low-k, Al→Cu 다마신/듀얼 다마신(배리어·시드·ECP·CMP 디싱/침식·캡핑막), EM(전자이동)
+- 미세화·대안 금속(Mo/Ru): 벌크 vs 실효 저항(크기 효과·배리어 잠식), Applied Materials Spectral Mo ALD(2026-02-10)·Selectra Mo Etch(2026-06-15) — 모든 층 Cu 대체 아님 구분
+- 학술 논문(imec IEEE IITC 2025-06-03): Ru semi-damascene 16nm 피치 평균 저항 656Ω/µm(목표 충족 40%) vs 별도 18~22nm 피치 시험 수율 90%+ — 완제품 수율 환산 금지
+- 실전 면접 질문: PM 후 페데스탈 히터 온도 readback 드리프트·via chain 저항 상위 꼬리 증가 시 4단계 대응 &amp; 압박 꼬리질문("인터락 안 울렸는데 계속 돌리자" vs "임계값 확 좁히자")
+
+출처:
+- SK하이닉스 뉴스룸 다마신 공정: https://news.skhynix.co.kr/damascene-process/
+- Applied Materials Spectral Mo ALD(2026-02-10): https://www.appliedmaterials.com/us/en/newsroom/press-releases/021026-applied-materials-unveils-transistor-and-wiring-innovations-faster-ai-chips.html
+- Applied Materials Selectra Mo Etch(2026-06-15): https://investor.appliedmaterials.com/news-releases/news-release-details/applied-materials-unveils-deposition-and-selective-etch-systems
+- imec IEEE IITC 2025 Ru semi-damascene(2025-06-03): https://www.imec-int.com/en/press/imec-demonstrates-16nm-pitch-ru-lines-record-low-resistance-obtained-using-semi-damascene
+- Counterpoint HBM 점유율(Q3 2026): https://counterpointresearch.com/ko/insights/hbm-share-q3-2026
+- Counterpoint 2027 출하 전망: https://counterpointresearch.com/en/insights/hbm-2027-samsung-shipment-share-lead
+- 파이낸셜뉴스/뉴스1 마이크론 RPO 173조(2026-12-28): https://www.fnnews.com/news/202612281510451670
+- IT조선 HBM4E 전략 비교(2026-12-29): https://it.chosun.com/news/articleView.html?idxno=3000000004297
+- 참고 기술 정리: 김첨지 금속배선 개념편(https://kimcheomji.tistory.com/19) / 실전편(https://kimcheomji.tistory.com/20)]]></description>
+      <enclosure url="https://oh183.github.io/semi-morning-brief/episodes/ep07.mp3" length="4976684" type="audio/mpeg"/>
+      <itunes:duration>00:10:22</itunes:duration>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Ep.06 · HBM4E 8단 조기 양산 심층 해부 &amp; 박막 증착(PVD·CVD·ALD) · IEDM 2026 논문</title>
       <guid isPermaLink="false">semi-morning-brief-ep06</guid>
