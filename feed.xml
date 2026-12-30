@@ -10,7 +10,7 @@
     <description>출근길 6~7분으로 듣는 반도체 최신 동향, 8대공정, 현업 엔지니어링과 실전 면접 인사이트</description>
     <language>ko</language>
     <copyright>반도체 모닝 브리핑</copyright>
-    <lastBuildDate>Wed, 30 Dec 2026 07:30:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 07:30:00 +0900</lastBuildDate>
     <generator>semi-morning-brief</generator>
     <image>
       <url>https://oh183.github.io/semi-morning-brief/artwork.jpg</url>
@@ -27,6 +27,29 @@
       <itunes:name>반도체 모닝 브리핑</itunes:name>
     </itunes:owner>
     <itunes:category text="Technology"/>
+    <item>
+      <title>Ep.09 · 패키징 &amp; HBM(TSV·MR-MUF·하이브리드 본딩) · DUV 9.3조·sHBM · ECTC 논문</title>
+      <guid isPermaLink="false">semi-morning-brief-ep09</guid>
+      <pubDate>Thu, 31 Dec 2026 07:30:00 +0900</pubDate>
+      <description><![CDATA[8대공정 ⑧ 패키징 &amp; HBM 완주 특집! 최신 DUV 9.3조 공시·청주 P&amp;T 증설·sHBM 검증 보도 + ECTC 2024·2026 학술 논문까지 한 번에 정리했습니다.
+- 최신 이슈(2026-12-31 기준): SK하이닉스 ASML DUV 스캐너 약 9조 3,135억 원(€65.3억, 2028년 말까지 순차 인도) 장기 확보 공시 및 삼성전자(9/8 ASML 협력·2028 DRAM High-NA 목표)·마이크론(12/17 IR 2020년대 말 ASML 확보·ID1) 교차 검증. Counterpoint Q3 2026 HBM 매출 점유율 추정(SK 44%·삼성 35%·마이크론 21%) 및 P&amp;T6 조기 가동·P&amp;T3 TSV 공간 확장. GPU 위 D램 직접 적층 sHBM(삼성 zHBM·마이크론 vHBM, 상용화 2030년 전후 전망) 보도. ※ 장비 확보 결정 ≠ 가동 완료·전용 배정·점유율 역전 확정, sHBM 일정은 검증·전망 단계
+- 패키징 핵심 원리(전공정 팹 연결): 책 쌓기 비유로 보는 TSV·백그라인딩(TTV·두께 세제곱 법칙), 어드밴스드 MR-MUF vs TC-NCF vs 하이브리드 본딩(Cu-Cu 직접접합·JEDEC 높이 완화 논의), CMP 국소/글로벌 평탄도·Cu recess 적정 창·파티클/Q-time·Warpage(상온 vs 고온)·TIM 방열·CoWoS("위로 쌓는 건 HBM, 옆으로 붙이는 건 CoWoS"), 적층 수율 곱셈 법칙(0.99^12≈88.6%)
+- 학술 논문 3단 분석: imec·EVG ECTC 2026 W2W(200nm Cu 피치·전 다이 overlay &lt;40nm) &amp; imec ECTC 2024 D2W(2µm 피치·Kelvin &gt;85%·daisy chain &gt;70%) — 병목→2~5년 로드맵→W2W vs D2W 양산 허들(시험 구조 시연 ≠ 100% 완제품 수율·특정 HBM 양산 확정)
+- 실전 면접 질문: EDS 정상 DRAM 다이 적층 시 특정 웨이퍼 가장자리 출신 다이에서 접합 후 open 불량 증가(CMP 평균 규격 내) 4단계 분석 &amp; 압박 꼬리질문("납기 촉박·평균 합격인데 전수 표면검사 계속할 것인가?")
+
+출처:
+- SK하이닉스 DUV 장비 취득 공시 요약(2026-12-30): https://www.awakeplus.co.kr/data/view/20261230801171
+- Reuters SK hynix ASML DUV(2026-12-30): https://www.reuters.com/world/asia-pacific/south-koreas-sk-hynix-acquire-duv-scanners-asml-69-billion-2026-12-30/
+- 블로터 청주 P&amp;T3 HBM 후공정 확장(2026-12-29): https://v.daum.net/v/0eAxAlrNCS
+- 위키트리 SK하이닉스 sHBM 검증 보도(2026-12-31): https://www.wikitree.co.kr/articles/1187864
+- imec·EVG ECTC 2026 W2W 200nm 하이브리드 본딩: https://www.imec-int.com/en/press/imec-and-ev-group-demonstrate-wafer-wafer-hybrid-bonding-200nm-interconnect-pitch-and-record
+- imec ECTC 2024 D2W 2µm 하이브리드 본딩: https://www.imec-int.com/en/press/imec-demonstrates-die-wafer-hybrid-bonding-cu-interconnect-pad-pitch-2mm
+- TSMC CoWoS: https://3dfabric.tsmc.com/english/dedicatedFoundry/technology/cowos.htm]]></description>
+      <enclosure url="https://oh183.github.io/semi-morning-brief/episodes/ep09.mp3" length="7188716" type="audio/mpeg"/>
+      <itunes:duration>14:58</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Ep.08 · EDS(전기적 특성 검사·리페어·KGD) · HBM 프로브카드 국산화 · ITC 논문</title>
       <guid isPermaLink="false">semi-morning-brief-ep08</guid>
