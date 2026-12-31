@@ -10,7 +10,7 @@
     <description>출근길 6~7분으로 듣는 반도체 최신 동향, 8대공정, 현업 엔지니어링과 실전 면접 인사이트</description>
     <language>ko</language>
     <copyright>반도체 모닝 브리핑</copyright>
-    <lastBuildDate>Thu, 31 Dec 2026 07:30:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 07:30:00 +0900</lastBuildDate>
     <generator>semi-morning-brief</generator>
     <image>
       <url>https://oh183.github.io/semi-morning-brief/artwork.jpg</url>
@@ -27,6 +27,29 @@
       <itunes:name>반도체 모닝 브리핑</itunes:name>
     </itunes:owner>
     <itunes:category text="Technology"/>
+    <item>
+      <title>Ep.10 · 양산기술 실전 &amp; 면접 총정리(SPC·FDC·APC·VM·4M) · 중국 팹 허가·IEEE TSM</title>
+      <guid isPermaLink="false">semi-morning-brief-ep10</guid>
+      <pubDate>Fri, 01 Jan 2027 07:30:00 +0900</pubDate>
+      <description><![CDATA[8대공정을 한 줄로 꿰는 Ep.10 양산기술 실전 &amp; 면접 총정리 특집! 최신 중국 팹 장비 허가 갱신 지연 보도·CES 2027 전략 + Panoptes VM·IEEE TSM 2025/2026 논문까지 한 번에 정리했습니다.
+- 최신 이슈(2027-01-01 기준): 삼성 시안 NAND(~40% 추정), SK하이닉스 우시 DRAM(30~35%)·다롄 NAND(40~45%)의 2027년 미국산 장비·부품 연간 허가 갱신 지연 전망 보도(2026-12-31 연합뉴스·머니투데이). SK하이닉스 국내 321단 과반 목표·CES 2027 참가 예고, 삼성 V10 BV-NAND·IR, 마이크론 FY27 Q1 미국 확대·뉴욕 마시 250억 달러 패키징 투자 3단계 교차 검증. ※ 갱신 지연 전망 ≠ 최종 불허·즉시 가동 중단
+- 양산기술 핵심 통합: 제빵 공장 비유로 보는 SPC·FDC·APC·VM(가상 계측) 연결과 fail-safe 원칙, 관리한계 vs 규격한계·Cp/Cpk, 4M 변경점 관리, 데이터 클렌징 기준(이상 spike 3σ 삭제 금지·결측 정상 대체 금지·데이터 누수 방지), 우선순위 딜레마 매트릭스(안전→고객 품질→불확실성 관리→생산성)
+- 공식 사례 &amp; 학술 논문 3단 분석: SK하이닉스·가우스랩스 Panoptes VM(SPIE AL 2024 공정 산포 29% 개선 ≠ 최종 수율 상승률, SPIE AL 2026 GRACE 설명 가능성 프레임워크), NIST IEEE TSM 2025 OGP 동적 샘플링 &amp; IEEE TSM 2026 I2S-VM(개입 기반 은닉 상태 분해) — 병목→2~5년 로드맵→양산 허들
+- 실전 면접 질문: PM 직후 증착 챔버 A에서 VM 막 두께 하락 예측 + 특정 recipe phase 센서 누락 + 실측 2장 정상(챔버 B 정상·납기 촉박) 4단계 판단 &amp; 압박 꼬리질문("계측 슬롯 부족·납기 손실 큰데 VM 틀렸다 보고 재가동 vs 전수 계측?")
+
+출처:
+- 연합뉴스 중국 팹 장비 허가 갱신 지연 보도(2026-12-31): https://www.yna.co.kr/view/AKR20261231123500003?section=industry%2Felectronics
+- 미 상무부 BIS VEU 특례 폐지 발표(2025-08-29): https://www.bis.gov/press-release/department-commerce-closes-export-controls-loophole-foreign-owned-semiconductor-fabs-china
+- 비즈트리뷴 SK하이닉스 CES 2027 참가(2026-12-31): https://www.biztribune.co.kr/news/articleView.html?idxno=365445
+- SK하이닉스 Panoptes VM(SPIE AL 2024): https://news.skhynix.com/en/gauss-labs-and-sk-hynix-present-ai-papers-at-spie-al-2024/
+- SK하이닉스 GRACE(SPIE AL 2026): https://news.skhynix.com/en/sk-hynix-and-gauss-labs-present-ai-based-semiconductor-virtual-metrology-research-at-spie-al-2026/
+- NIST / IEEE TSM 38(2) 2025 OGP 동적 샘플링: https://www.nist.gov/publications/comparative-study-semiconductor-virtual-metrology-methods-and-novel-algorithmic
+- IEEE TSM 39(3) 2026 I2S-VM: https://ieeexplore.ieee.org/document/11609289/]]></description>
+      <enclosure url="https://oh183.github.io/semi-morning-brief/episodes/ep10.mp3" length="7601324" type="audio/mpeg"/>
+      <itunes:duration>15:50</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Ep.09 · 패키징 &amp; HBM(TSV·MR-MUF·하이브리드 본딩) · DUV 9.3조·sHBM · ECTC 논문</title>
       <guid isPermaLink="false">semi-morning-brief-ep09</guid>
